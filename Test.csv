@@ -1,0 +1,24 @@
+posting_date,internship_title,employment_type,work_mode,industry,location,company_name,company_size,company_age,linkedin_presence,website_available,domain_age_months,verification_status,stipend,unrealistic_salary_flag,payment_required,registration_fee,job_description_length,grammatical_errors,vague_description_score,urgency_score,keyword_spam_score,fake_certificate_offer,recruiter_experience_years,recruiter_email_type,suspicious_email_domain,recruiter_response_time_hours,social_media_presence,emotional_manipulation_score,phishing_language_score,trust_signal_score,fraud_score
+10-09-2026,ML Engineer,Internship,Remote,Marketing,Berlin,"Russell, Medina and Evans",Startup,23,1,1,286,1,43083,0,0,0,2009,1,42,14,15,0,0.3,Free,1,17.6,1,12,28,48.4,51.8
+10-05-2020,UI/UX Designer,Contract,Onsite,Marketing,Bangalore,Hays-White,Startup,12,0,1,170,1,26888,0,0,0,1901,1,51,29,14,1,5.1,Free,1,30.2,1,9,27,47.6,75.3
+18-07-2021,UI/UX Designer,Internship,Hybrid,Gaming,Toronto,"Obrien, Gonzalez and Harris",Small,10,1,1,130,1,35353,0,0,0,1060,0,0,5,26,0,6,Free,1,12.5,0,26,18,98.8,0
+04-02-2021,UI/UX Designer,Part-Time,Remote,AI,Berlin,"Martinez, Odonnell and Davidson",Enterprise,33,1,1,399,1,23666,0,0,0,1523,3,21,6,30,0,3.8,Corporate,0,24.6,1,20,0,72.2,11
+31-12-2020,AI Research Intern,Internship,Onsite,EdTech,Toronto,Garcia-Owens,Small,14,0,1,172,1,56479,0,0,0,2203,3,44,0,19,0,7,Free,1,30.3,0,16,50,34.4,56
+20-06-2026,AI Research Intern,Part-Time,Remote,Software,San Francisco,Oneal PLC,Startup,24,0,1,295,0,19507,0,0,0,937,2,29,29,4,0,6.3,Corporate,0,9.4,1,43,5,66.3,10.6
+27-06-2022,Backend Developer,Contract,Onsite,AI,Sydney,"Flores, Dixon and Hernandez",Medium,1,1,1,23,0,43205,0,1,4191,223,2,9,100,7,0,0,Corporate,0,18.5,1,50,17,70.2,60.9
+10-12-2023,AI Research Intern,Contract,Hybrid,Healthcare,Bangalore,Glenn and Sons,Startup,12,1,0,138,0,33813,0,0,0,1860,2,41,11,0,1,3.1,Corporate,0,8.8,1,28,4,48.3,21.2
+12-04-2019,AI Research Intern,Internship,Remote,Cybersecurity,San Francisco,"Green, Moss and Nash",Small,18,1,1,202,1,12328,0,1,1002,2156,2,0,17,41,0,3.7,Corporate,0,38.8,1,63,15,90.5,31.1
+23-05-2021,AI Research Intern,Contract,Remote,AI,Bangalore,Garcia and Sons,Enterprise,16,1,1,175,0,12219,0,0,0,2112,1,13,16,49,0,4.4,Corporate,0,9.7,1,27,26,59.6,16.1
+27-11-2018,ML Engineer,Internship,Hybrid,E-Commerce,London,"Mcbride, Johnson and Ortiz",Small,29,1,1,337,1,27623,0,0,0,1831,4,0,4,33,0,5.5,Free,1,10.6,1,40,10,86.8,9.1
+22-01-2022,Marketing Intern,Contract,Remote,Gaming,London,Jones LLC,Medium,22,1,1,274,0,24653,0,0,0,2669,2,22,14,21,0,7.1,Corporate,0,1,1,81,45,42.9,16.9
+06-11-2023,AI Research Intern,Part-Time,Remote,Cybersecurity,San Francisco,Turner-Fields,Small,23,1,1,277,0,36824,0,0,0,1943,8,21,34,0,0,9.7,Corporate,0,1,1,55,46,25.5,44.4
+07-09-2026,Cloud Engineer,Contract,Hybrid,Software,Sydney,Schultz-Reese,Startup,31,1,1,354,0,42613,0,0,0,1488,3,30,85,8,0,7.9,Corporate,0,11.9,1,54,2,63.5,0
+29-12-2025,Backend Developer,Part-Time,Remote,AI,San Francisco,Cruz PLC,Startup,13,1,1,152,1,17151,0,1,2942,1297,1,6,74,58,1,2.7,Corporate,0,32.3,1,12,21,70.7,72.3
+11-05-2018,Cybersecurity Analyst,Part-Time,Hybrid,FinTech,New York,"Mahoney, Alexander and Armstrong",Small,27,1,1,336,0,39236,0,1,4962,2231,2,17,31,6,0,0,Corporate,0,10.4,1,41,0,75.1,15.8
+13-08-2022,Marketing Intern,Internship,Onsite,EdTech,San Francisco,Lindsey Ltd,Small,34,1,1,394,1,21853,0,0,0,2909,4,13,64,25,0,5.3,Free,1,23.2,1,9,58,48,48.1
+09-02-2020,Frontend Developer,Full-Time,Hybrid,E-Commerce,Bangalore,"Rice, Harrison and Johnson",Small,7,1,1,116,1,49435,0,0,0,1591,2,73,43,0,1,0,Corporate,0,16.6,1,15,10,50.5,45.5
+19-07-2024,ML Engineer,Internship,Hybrid,Cybersecurity,London,Rios and Sons,Small,33,0,1,360,0,26176,0,0,0,3317,1,25,63,7,0,9.1,Free,1,20.9,1,68,0,60.2,27.8
+24-02-2022,Cybersecurity Analyst,Full-Time,Onsite,Gaming,London,Cox-Lee,Enterprise,16,1,1,170,1,2000,0,0,0,2666,1,14,70,41,0,4.3,Corporate,0,13.8,0,35,39,47.4,27
+24-10-2025,UI/UX Designer,Part-Time,Remote,Healthcare,Singapore,"Beltran, Malone and Crawford",Startup,3,1,1,67,1,37955,0,0,0,1742,4,70,29,0,0,4,Free,1,33.2,0,0,3,60.8,48.2
+30-08-2024,Cybersecurity Analyst,Full-Time,Hybrid,Cybersecurity,San Francisco,Shaffer and Sons,Startup,19,1,1,221,1,39114,0,0,0,1686,1,12,62,37,0,8.2,Corporate,0,12.8,1,0,0,80.8,9.8
+30-04-2021,Cybersecurity Analyst,Full-Time,Remote,E-Commerce,Berlin,Walsh and Sons,Enterprise,16,1,1,185,1,52265,0,0,0,2116,4,16,0,44,0,4.1,Corporate,0,13.8,1,21,24,55.9,10.8
